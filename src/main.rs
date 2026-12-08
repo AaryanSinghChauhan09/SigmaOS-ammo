@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-ammo — CLI over the Ammo entity store.
 //!
 //! Commands per entity (round (Round), magazine (Magazine)):

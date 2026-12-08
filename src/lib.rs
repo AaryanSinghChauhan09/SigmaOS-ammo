@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-ammo: Ammunition game model.
 //!
 //! Real implementation: rounds, magazines, validation.
