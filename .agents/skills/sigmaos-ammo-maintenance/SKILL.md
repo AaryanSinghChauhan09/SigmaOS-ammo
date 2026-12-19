@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ammo-maintenance
-description: Maintain SigmaOS-ammo (system): Ammunition game model.
+description: "Maintain SigmaOS-ammo (system): Ammunition game model."
 ---
 
 # SigmaOS-ammo Maintenance & Parity Skill
