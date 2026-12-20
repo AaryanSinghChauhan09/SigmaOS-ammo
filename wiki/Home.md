@@ -1,6 +1,6 @@
 # SigmaOS-ammo
 
-GitHub description is a placeholder; component scope remains unclassified.
+Ammunition game model.
 
 ## Overview
 
