@@ -3,7 +3,7 @@ name = "SigmaOS-ammo"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component - part of multi-repository architecture"
+description = "Ammunition game model."
 
 [lib]
 name = "ammo"
