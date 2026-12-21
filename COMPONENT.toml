@@ -7,7 +7,7 @@ description = "Ammunition game model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-ammo"]
 depends_on = []
 
 [maturity]
