@@ -4,7 +4,7 @@ Ammunition game model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-ammo`
 - **Maturity:** Implemented
 - **Language:** rust
 
